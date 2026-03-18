@@ -41,7 +41,6 @@ Both datasets were cleaned, formatted, and merged into a single master spreadshe
 - Sales by Channel (Shopify vs Square)
 - Revenue Trends Over Time
 - Average Transacion Value (ATV)
-- Product & Market Performance
 - KPI Tracking using XLOOKUP
 
 
