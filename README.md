@@ -1,5 +1,5 @@
 # Barb-Bar LLC Sales Performance Analysis (Jan 2023 – July 2025)
-##Project Note
+## Project Note
 Due to the use of private business data from Barb-Bar LLC, the full dataset, dashboards, and analysis files are not publicly available in this repository. 
 This repository provides an overview of the project, methodology, tools used, and key insights.
 The complete project—including Excel dashboards and datasets—can be demonstrated during an interview upon request.
